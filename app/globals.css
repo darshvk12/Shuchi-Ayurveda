@@ -1,0 +1,40 @@
+/* Layer order: the original hand-written design system sits in `legacy`
+   (loaded untouched from /public/assets/css by app/layout.tsx), so Tailwind
+   utilities can always override it where React components use them. */
+@layer theme, legacy, components, utilities;
+
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+/* Brand tokens exposed to Tailwind (bg-forest, text-gold, font-disp, …) */
+@theme {
+  --color-forest: #163b2c;
+  --color-forest-deep: #0e2a1e;
+  --color-forest-ink: #16291e;
+  --color-pine: #123325;
+  --color-cream: #f7f0e3;
+  --color-cream-2: #e9dfc9;
+  --color-ivory: #fffaf0;
+  --color-gold: #c9a45c;
+  --color-gold-light: #ecd9a8;
+  --color-gold-deep: #9a7630;
+  --color-gold-ink: #8c6a25;
+  --color-sage: #5d6960;
+  --font-disp: "Cinzel", Georgia, serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+  --ease-brand: cubic-bezier(0.22, 0.8, 0.24, 1);
+  --animate-rev-in: rev-in 0.55s cubic-bezier(0.22, 0.8, 0.24, 1) both;
+
+  @keyframes rev-in {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: none; }
+  }
+
+  --animate-rev-progress: rev-progress 7s linear both;
+
+  @keyframes rev-progress {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "shuchi-ayurveda-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shuchi Ayurveda static showcase website",
+  "scripts": {
+    "dev": "python -m http.server 5173",
+    "build": "python build.py",
+    "deploy": "npx vercel --prod"
+  }
+}

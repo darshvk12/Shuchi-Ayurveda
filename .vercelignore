@@ -1,0 +1,9 @@
+.claude
+.git
+.next
+node_modules
+legacy-static
+__pycache__
+*.pyc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1519 @@
+{
+ "store": "https://www.amazon.in/s?i=merchant-items&me=A3LYRKGVTU9C4F&s=popularity-rank&fs=true",
+ "wa": "https://wa.me/919998854848",
+ "products": [
+  {
+   "id": "heartiva",
+   "file": "heartiva-combo",
+   "name": "Heartiva Combo",
+   "word": "HEARTIVA",
+   "cat": "Cardiac Revitalization",
+   "title": "Heartiva™ by Shuchi Ayurveda",
+   "short": "Cardiac rejuvenation combo",
+   "tagline": "Rhythmic strength. Cardiac clarity. Ayurvedic confidence. A dual-form Rasayana for the heart: tablet + syrup.",
+   "pack": "500 ml syrup + 60 tablets",
+   "chips": [
+    "Cardiac Health",
+    "GMP",
+    "ISO"
+   ],
+   "hl": [
+    "Supports cardiac rejuvenation",
+    "Enhances circulation & stamina"
+   ],
+   "c1": "#b02433",
+   "c2": "#4d0b14",
+   "acc": "#ffc9c4",
+   "amazon": "https://www.amazon.in/dp/B0G3XJ6DVJ",
+   "ticker": [
+    "Heartiva",
+    "Rhythmic Strength",
+    "Cardiac Clarity",
+    "Ayurvedic Confidence"
+   ],
+   "story": {
+    "eyebrow": "A Story of the Heart",
+    "h": "Where Ayurveda meets <em>rhythm</em>",
+    "p": [
+     "Before ECGs and enzymes, ancient Ayurvedic sages observed the heartbeat as consciousness in motion. The heart, or Hridaya, was not just a muscular organ — it was the home of Prana (life force), Ojas (immunity), and Sattva (mental serenity).",
+     "Modern life disrupts this sacred rhythm through toxic lipids and irregular digestion, chronic stress and shallow breath, unprocessed emotion and poor circulation.",
+     "Heartiva™ was created not just to restore cardiac strength, but to awaken the rhythm your body remembers — by purifying blood, calming the nervous system, and realigning vascular intelligence."
+    ],
+    "cards": [
+     [
+      "Heartiva Tablets · 60",
+      "Deep Rasayana for cardiac tone, lipid modulation, and nervous steadiness."
+     ],
+     [
+      "Heartiva Syrup · 500 ml",
+      "Fast-acting decoction to clear srotas (channels), cool inflammation, and support breath-energy."
+     ],
+     [
+      "Charaka Samhita",
+      "Arjuna and Guggul in Hridroga."
+     ],
+     [
+      "Bhavaprakash Nighantu",
+      "Jyotishmati and Pushkarmool for heart-mind balance."
+     ]
+    ]
+   },
+   "ingr_h": "Core botanical intelligence",
+   "ingr_p": "Every herb in Heartiva™ has a specific role — strengthening Hridaya, purifying Rasa-Rakta, or balancing Sadhaka Pitta.",
+   "ingr": [
+    [
+     "Heartiva Tablet · per 600 mg tablet",
+     [
+      [
+       "Arjun Chhal",
+       "Terminalia arjuna",
+       "200 mg"
+      ],
+      [
+       "Guggul",
+       "Commiphora wightii",
+       "150 mg"
+      ],
+      [
+       "Kokam",
+       "Garcinia cambogia",
+       "150 mg"
+      ],
+      [
+       "Jyotishmati",
+       "Celastrus paniculatus",
+       "100 mg"
+      ]
+     ]
+    ],
+    [
+     "Heartiva Syrup · per 10 ml",
+     [
+      [
+       "Lahsun",
+       "Allium sativum",
+       "750 mg"
+      ],
+      [
+       "Adrak",
+       "Zingiber officinale",
+       "750 mg"
+      ],
+      [
+       "Arjun",
+       "Terminalia arjuna",
+       "750 mg"
+      ],
+      [
+       "Nimbu",
+       "Citrus limon",
+       "500 mg"
+      ],
+      [
+       "Haldi",
+       "Curcuma longa",
+       "100 mg"
+      ],
+      [
+       "Alsi",
+       "Linum usitatissimum",
+       "100 mg"
+      ],
+      [
+       "Punarnava",
+       "Boerhaavia diffusa",
+       "100 mg"
+      ],
+      [
+       "Tagar",
+       "Valeriana wallichii",
+       "100 mg"
+      ],
+      [
+       "Ashwagandha",
+       "Withania somnifera",
+       "100 mg"
+      ],
+      [
+       "Pushkarmool",
+       "Inula racemosa",
+       "50 mg"
+      ],
+      [
+       "Kutki",
+       "Picrorhiza kurroa",
+       "50 mg"
+      ],
+      [
+       "Akik Pishti",
+       "Classical mineral",
+       "50 mg"
+      ],
+      [
+       "Peepal Leaf",
+       "Ficus religiosa",
+       "50 mg"
+      ],
+      [
+       "Til",
+       "Sesamum indicum",
+       "50 mg"
+      ],
+      [
+       "Dalchini",
+       "Cinnamomum verum",
+       "25 mg"
+      ],
+      [
+       "Honey & Apple Cider Vinegar",
+       "Natural base",
+       "2.5 gm · 0.25 ml"
+      ]
+     ]
+    ]
+   ],
+   "works": {
+    "h": "The five channels of <em>heart wellness</em>",
+    "p": "In modern terms: Heartiva helps reduce LDL cholesterol, improves endothelial elasticity, regulates cortisol-linked stress chemistry, and supports emotional homeostasis.",
+    "steps": [
+     [
+      "Rasa & Rakta Dhatu Shuddhi",
+      "Blood purification and lymphatic cleansing."
+     ],
+     [
+      "Srotoshodhana",
+      "Microchannel decongestion for circulation."
+     ],
+     [
+      "Sadhaka Pitta Alignment",
+      "Mood-cardiac balance and rhythm clarity."
+     ],
+     [
+      "Hridaya Balya",
+      "Structural heart tone and pulse nourishment."
+     ],
+     [
+      "Ojas Vardhan",
+      "Long-term cardiac immunity and rejuvenation."
+     ]
+    ]
+   },
+   "who": {
+    "h": "Ideal for adults seeking <em>cardiac wellness</em>",
+    "note": "35+ recommended — works best when paired with a mindful lifestyle and movement.",
+    "items": [
+     [
+      "Adults 35+ with lipid imbalance",
+      "Early-stage hypertension or cholesterol concerns."
+     ],
+     [
+      "Busy professionals",
+      "Under chronic emotional or physical stress."
+     ],
+     [
+      "Post-COVID cardiac support",
+      "Post-infection recovery and heart health maintenance."
+     ],
+     [
+      "Women in perimenopause",
+      "Needing emotional-cardiac harmony."
+     ],
+     [
+      "Seniors seeking safe Rasayana",
+      "Blood flow, pulse, and breath support."
+     ]
+    ]
+   },
+   "use": {
+    "h": "Dosage & Ayurvedic <em>daily protocol</em>",
+    "rows": [
+     [
+      "Tablet",
+      "1 tablet twice daily after meals."
+     ],
+     [
+      "Syrup",
+      "15 ml twice daily after meals (shake well)."
+     ],
+     [
+      "Morning ritual",
+      "Sheetali + Anulom Vilom breath."
+     ],
+     [
+      "Mid-morning",
+      "Heartiva syrup with rose decoction."
+     ],
+     [
+      "Evening",
+      "Tablet with a light walk and warm cumin-fennel tea."
+     ],
+     [
+      "Include",
+      "Ghee, walnuts, pomegranate, drumstick leaves."
+     ],
+     [
+      "Avoid",
+      "Anger, night wakefulness, cold and oily food."
+     ]
+    ]
+   },
+   "faq": {
+    "results": "Most users notice improved energy levels and reduced breathlessness within 2-3 weeks. Full cardiovascular benefits, including improved heart function and cholesterol balance, typically manifest after 60-90 days of consistent use.",
+    "meds": "especially heart medications, blood thinners, or cholesterol medications",
+    "time": "Take 15 ml syrup or 1 tablet twice daily after meals with warm water or milk. This timing aligns with Ayurvedic principles for optimal absorption and cardiovascular support."
+   }
+  },
+  {
+   "id": "urotiva",
+   "file": "urotiva",
+   "name": "Urotiva Syrup",
+   "word": "UROTIVA",
+   "cat": "Kidney & Urinary Balance",
+   "title": "Urotiva™ Syrup",
+   "short": "Kidney & urinary support",
+   "tagline": "Break down stones, cool the tract, and restore smooth urinary flow with a classical blend trusted by vaidya lineage.",
+   "pack": "300 ml therapeutic syrup",
+   "chips": [
+    "Kidney Care",
+    "GMP",
+    "ISO"
+   ],
+   "hl": [
+    "Flushes stones naturally",
+    "Soothes burning & discomfort"
+   ],
+   "c1": "#2b7fa0",
+   "c2": "#0b3345",
+   "acc": "#bfe9f7",
+   "amazon": "https://www.amazon.in/dp/B0G4MBFR29",
+   "ticker": [
+    "Urotiva",
+    "Kidney & Urinary Balance",
+    "Break Down Stones",
+    "Cool The Tract",
+    "Restore Smooth Flow"
+   ],
+   "story": {
+    "eyebrow": "Essence of Ayurveda",
+    "h": "Born from the sacred <em>Mutravaha Srotas</em>",
+    "p": [
+     "In Ayurveda, the urinary system — Mutravaha Srotas — is a sacred network responsible for eliminating waste, regulating fluid balance, and anchoring Apana Vata, the force of downward detox. When this stream is blocked by toxins, heat, or stagnation, it gives rise to discomfort across the body.",
+     "Urotiva™ Syrup is a 300 ml Ayurvedic proprietary formula crafted for individuals facing urinary discomfort, kidney stones, or toxin buildup. It combines Ashmaribhedaka (stone-dissolving) and Mutravirechaka (urine-clearing) herbs with gentle alkalizing salts to restore urinary flow, detox the kidneys, and cool the internal fire."
+    ],
+    "cards": [
+     [
+      "Ethically sourced, honestly made",
+      "Classical stone-dissolving herbs that clear Ashmari, Mutradaha, and Mutrakricchra without synthetic additives."
+     ],
+     [
+      "Fits your lifestyle",
+      "Pitta-cooling botanicals such as Punarnava, Varuna, and Pashanbhed keep the stream cool, hydrated, and moving."
+     ],
+     [
+      "Daily cleansing ritual",
+      "10–15 ml twice daily to dissolve stagnation, flush toxins, and protect Apana Vata."
+     ],
+     [
+      "Quality assurance",
+      "Lab tested for purity and heavy-metal safety, with a stone-recurrence control protocol."
+     ]
+    ]
+   },
+   "ingr_h": "Key ingredients & their Ayurvedic actions",
+   "ingr_p": "Every herb is chosen for a precise role — stone dissolution, stream cooling, or mucosal protection.",
+   "ingr": [
+    [
+     "",
+     [
+      [
+       "Bhumiamla",
+       "Phyllanthus niruri",
+       "Ashmaribhedana, Pitta pacifier, liver-renal detox."
+      ],
+      [
+       "Gokshura",
+       "Tribulus terrestris",
+       "Mutravirechaka; nourishes kidneys and reproductive tissues."
+      ],
+      [
+       "Kasni",
+       "Cichorium intybus",
+       "Pitta-shamana; cleanses liver and bladder."
+      ],
+      [
+       "Pattharchatta",
+       "Bryophyllum pinnatum",
+       "Loosens stone adhesions, relieves cramps."
+      ],
+      [
+       "Pashanbheda",
+       "Bergenia ligulata",
+       "Reduces stone density, protects mucosa."
+      ],
+      [
+       "Punarnava",
+       "Boerhavia diffusa",
+       "Diuretic, Shothahara; reduces swelling."
+      ],
+      [
+       "Varun",
+       "Crataeva nurvala",
+       "Strengthens bladder wall, prevents recurrence."
+      ],
+      [
+       "Balam Kheera",
+       "Kigelia africana",
+       "Soothes urinary lining and improves pranic circulation."
+      ],
+      [
+       "Kalmi Shora",
+       "Potassium nitrate",
+       "Cooling salt that relieves burning and balances pH."
+      ],
+      [
+       "Nausadar",
+       "Ammonium chloride",
+       "Mild diuretic that helps remove salt retention and heaviness."
+      ],
+      [
+       "Citric Acid",
+       "Natural fruit source",
+       "Alkalizes urine, reduces uric acid, prevents crystal clusters."
+      ],
+      [
+       "Baking Soda",
+       "Sodium bicarbonate",
+       "Neutralizes acidity and relieves Mutradaha (burning)."
+      ]
+     ]
+    ]
+   ],
+   "works": {
+    "h": "The Ayurvedic mechanism of <em>cleansing</em>",
+    "p": "Urotiva™ acts on multiple layers of the urinary system, stacking detox, cooling, and toning actions to keep Mutravaha Srotas open and calm.",
+    "steps": [
+     [
+      "Dissolves stones naturally",
+      "Ashmaribhedaka botanicals disintegrate mineral deposits without harsh synthetic alkalis."
+     ],
+     [
+      "Alkalizes & cools",
+      "Citric salts and cooling herbs soothe inflamed tracts and stabilize Pitta heat."
+     ],
+     [
+      "Clears Mutravaha Srotas",
+      "Mutravirechaka herbs improve flow, removing stagnation and obstruction."
+     ],
+     [
+      "Reduces burning & uric acid",
+      "Alkaline salts and anti-inflammatory botanicals ease Mutradaha, bloating, and acid overload."
+     ],
+     [
+      "Renal rejuvenation",
+      "Tonic herbs strengthen the bladder wall and support ongoing kidney resilience."
+     ]
+    ]
+   },
+   "who": {
+    "h": "For anyone 12+ facing <em>urinary challenges</em>",
+    "note": "12+ recommended — ideal for teens to adults who need gentle urinary support.",
+    "items": [
+     [
+      "Kidney stone history",
+      "Ashmari prevention and post-procedure care."
+     ],
+     [
+      "Burning or painful urination",
+      "Mutradaha / Mutrakricchra episodes."
+     ],
+     [
+      "Water retention",
+      "Incomplete voiding, swelling, heaviness."
+     ],
+     [
+      "UTI symptoms",
+      "Bladder irritation, urgency, frequency."
+     ],
+     [
+      "Elevated uric acid",
+      "Oxalate sensitivity and metabolic heat."
+     ],
+     [
+      "Detox or dehydration",
+      "Post-summer cleanses, sedentary routines."
+     ]
+    ]
+   },
+   "use": {
+    "h": "Simple daily dosing to keep the <em>stream flowing</em>",
+    "rows": [
+     [
+      "General wellness",
+      "10 ml twice daily after meals."
+     ],
+     [
+      "During active stones",
+      "15 ml twice daily (under Vaidya supervision)."
+     ],
+     [
+      "Preventive use",
+      "10 ml daily during heat or seasonal cleanses."
+     ],
+     [
+      "Best taken with",
+      "Lukewarm water or coconut water."
+     ],
+     [
+      "Avoid",
+      "Cold, spicy foods and holding urine."
+     ],
+     [
+      "Morning hydration",
+      "Start with coriander-barley water to gently flush and alkalize."
+     ],
+     [
+      "Cooling breath",
+      "Practice Sheetali pranayama to settle Pitta heat in the tract."
+     ]
+    ]
+   },
+   "faq": {
+    "results": "Most users notice improved urinary flow and reduced discomfort within 1-2 weeks. For stone dissolution, results typically manifest after 30-60 days of consistent use, depending on stone size and composition.",
+    "meds": "especially diuretics or kidney medications",
+    "time": "Take your dose twice daily after meals with warm water. This timing aligns with Ayurvedic principles for optimal absorption and urinary tract support."
+   }
+  },
+  {
+   "id": "fitova",
+   "file": "fitova",
+   "name": "Fitova Syrup",
+   "word": "FITOVA",
+   "cat": "Metabolic Reset",
+   "title": "Fitova™ Metabolic Detox Syrup",
+   "short": "Herbal fat cutter formula",
+   "tagline": "Ignite Agni, clear Ama, and guide sustainable inch-loss with a weight-care protocol rooted in classical Ayurvedic wisdom.",
+   "pack": "500 ml botanical syrup",
+   "chips": [
+    "Weight Balance",
+    "GMP",
+    "ISO"
+   ],
+   "hl": [
+    "Boosts metabolism gently",
+    "Reduces cravings & bloating"
+   ],
+   "c1": "#2c7a45",
+   "c2": "#0b2c17",
+   "acc": "#c8efbd",
+   "amazon": "https://www.amazon.in/dp/B0G3X1D6V4",
+   "ticker": [
+    "Fitova",
+    "Metabolic Detox",
+    "Ama Release",
+    "Inch-Loss Ritual"
+   ],
+   "story": {
+    "eyebrow": "Why Fitova™?",
+    "h": "Inspired by Agni-deepana, Medohara & <em>Rasayana</em>",
+    "p": [
+     "Weight gain in Ayurveda is rarely “calorie math”. It is a story of sluggish Agni, sticky Ama, and Meda dhatu that no longer follows the body’s intelligence. Fitova™ re-educates this trio through a daily syrup ritual that clears toxins, improves circulation, and restores satiety signaling.",
+     "Fitova™ is brewed in three Ayurvedic stages — decoction, paste, and oil — to ensure every herb releases its fat-metabolizing, appetite-balancing, and detox benefits without harsh stimulants."
+    ],
+    "cards": [
+     [
+      "Agni awareness",
+      "Trikatu and Pippali ignite digestive fire without overheating sensitive stomachs."
+     ],
+     [
+      "Meda modulation",
+      "Guggul, Vrikshamla, and Vidanga nudge stored fat into circulation for fuel."
+     ],
+     [
+      "Lymphatic flow",
+      "Punarnava and Musta de-puff tissues, relieve water retention, and contour inches."
+     ],
+     [
+      "Mindful cravings",
+      "Cinnamon, Jeera, and fennel stabilize sugar swings to prevent emotional snacking."
+     ]
+    ]
+   },
+   "ingr_h": "Core botanical intelligence",
+   "ingr_p": "Every herb in Fitova™ has a specific role — stoking Agni, clearing Ama, moving lymph, or steadying the mind.",
+   "ingr": [
+    [
+     "",
+     [
+      [
+       "Guggul",
+       "Commiphora mukul",
+       "Medohara resin that mobilizes stubborn fat deposits."
+      ],
+      [
+       "Trikatu",
+       "Pippali · Maricha · Shunthi",
+       "Triple spice blend that awakens Agni and metabolism."
+      ],
+      [
+       "Vrikshamla",
+       "Garcinia cambogia",
+       "Reduces cravings and blocks excessive fat synthesis."
+      ],
+      [
+       "Vidanga",
+       "Embelia ribes",
+       "Breaks down Ama and stubborn Kapha."
+      ],
+      [
+       "Punarnava",
+       "Boerhavia diffusa",
+       "Diuretic herb that releases water retention and puffiness."
+      ],
+      [
+       "Musta",
+       "Cyperus rotundus",
+       "Balances blood sugar, calms emotional hunger."
+      ],
+      [
+       "Cinnamon Leaf",
+       "Cinnamomum tamala",
+       "Supports insulin sensitivity and satiety cues."
+      ],
+      [
+       "Jeera & Fennel",
+       "Cuminum cyminum · Foeniculum vulgare",
+       "Relieve bloating and drive nutrient absorption."
+      ]
+     ]
+    ]
+   ],
+   "works": {
+    "h": "Metabolic actions layered for <em>safe inch-loss</em>",
+    "p": "Fitova™ stacks five complementary actions — detox, thermogenesis, appetite balance, lymph drainage, and nourishment — to create sustainable results without jitters.",
+    "steps": [
+     [
+      "Clears Ama & bloating",
+      "Punarnava, Jeera, and Hing release trapped gases and fluid."
+     ],
+     [
+      "Ignites Agni",
+      "Trikatu rekindles digestion so nutrients convert to usable energy."
+     ],
+     [
+      "Mobilizes Meda",
+      "Guggul and Vrikshamla escort stored fat into metabolic pathways."
+     ],
+     [
+      "Balances cravings",
+      "Musta, cinnamon, and fennel regulate blood sugar and satiety."
+     ],
+     [
+      "Rebuilds energy",
+      "Giloy and lemongrass infuse micronutrients for steady vitality."
+     ]
+    ]
+   },
+   "who": {
+    "h": "Designed for every season of <em>weight balance</em>",
+    "note": "Gender neutral — works for adults 18+ when paired with mindful eating and movement.",
+    "items": [
+     [
+      "Desk-bound professionals",
+      "Sedentary schedules, sluggish digestion, mindless snacking."
+     ],
+     [
+      "Postpartum reset",
+      "Water retention, slow metabolism, low energy."
+     ],
+     [
+      "PCOS & thyroid journeys",
+      "Hormone-related inch gain and cravings."
+     ],
+     [
+      "Men with belly fat",
+      "Central obesity, cravings for fried or sugary foods."
+     ],
+     [
+      "Traveling professionals",
+      "Jet lag, meal timing chaos, bloating."
+     ],
+     [
+      "Detox seekers",
+      "Before or after seasonal cleanses or festive indulgences."
+     ]
+    ]
+   },
+   "use": {
+    "h": "Sip, move, breathe: the 30-day <em>Fitova™ ritual</em>",
+    "rows": [
+     [
+      "Morning dose",
+      "15 ml on an empty stomach with lukewarm lemon water."
+     ],
+     [
+      "Evening dose",
+      "15 ml 30 minutes before dinner to curb late-night cravings."
+     ],
+     [
+      "Active detox window",
+      "Follow with 20 minutes of brisk walking or yoga twists."
+     ],
+     [
+      "Weekly reset",
+      "One mono-meal day (kitchari or soups) to accelerate Ama release."
+     ],
+     [
+      "Hydration pairing",
+      "Sip cumin-coriander-fennel water through the day."
+     ],
+     [
+      "Course duration",
+      "30 days for the intensive phase; continue daily or on alternate days for maintenance."
+     ]
+    ]
+   },
+   "faq": {
+    "results": "Most users notice improved digestion and reduced bloating within 1-2 weeks. Visible inch-loss and metabolic improvements typically manifest after 30-60 days of consistent use, especially when combined with mindful eating and movement.",
+    "meds": "especially diabetes or thyroid medications",
+    "time": "Take 15 ml on an empty stomach in the morning with lukewarm lemon water, and 15 ml 30 minutes before dinner. This timing aligns with Ayurvedic principles for optimal Agni activation and appetite balance."
+   }
+  },
+  {
+   "id": "manthrill",
+   "file": "manthrill-capsules",
+   "name": "Manthrill Capsules",
+   "word": "MANTHRILL",
+   "cat": "Male Vitality",
+   "title": "Manthrill by Shuchi Ayurveda",
+   "short": "Energy & stamina support",
+   "tagline": "A Rasayana that rebuilds Tejas, Prana, and Ojas to revive your masculine core with grace, strength, and grounded vitality.",
+   "pack": "30 capsules",
+   "chips": [
+    "Male Vitality",
+    "GMP",
+    "ISO"
+   ],
+   "hl": [
+    "Systemic vitality restoration",
+    "Daily Rasayana ritual"
+   ],
+   "c1": "#2a36a0",
+   "c2": "#0a0e3a",
+   "acc": "#c6cdff",
+   "amazon": "https://www.amazon.in/s?i=merchant-items&me=A3LYRKGVTU9C4F&s=popularity-rank&fs=true",
+   "ticker": [
+    "Manthrill",
+    "Awaken Energy",
+    "Embody Vitality",
+    "Revive Your Masculine Core"
+   ],
+   "story": {
+    "eyebrow": "Essence of Masculinity",
+    "h": "The lost flame needs a <em>sacred rebirth</em>",
+    "p": [
+     "In Ayurveda, masculinity is an energetic embodiment — the fusion of Tejas (inner fire), Prana (life force), and Ojas (vital essence). When these three dance in harmony, Vīrya arises: a presence that is radiant, grounded, and unwavering.",
+     "Burnout culture, digital overstimulation, sedentary living, and repressed emotion are muting that flame. Quick fixes drain long-term vitality.",
+     "Manthrill is the antidote. Crafted as a Rasayana for the modern man, it rebuilds essence from Shukra Dhatu to Manovaha Srotas (mind channels), restoring strength, steadiness, and self-trust."
+    ],
+    "cards": [
+     [
+      "Reclaims Tejas + Prana",
+      "Adaptogenic botanicals reignite inner fire without overstimulation."
+     ],
+     [
+      "Stabilizes Ojas",
+      "Royal nutraceuticals and nerve tonics preserve the subtle essence of vitality."
+     ],
+     [
+      "Grounds modern minds",
+      "Neuro-endocrine balancers calm anxiety, focus intent, and deepen purpose."
+     ],
+     [
+      "Backed by nature",
+      "Each ingredient is extracted using low-heat technology to preserve its phytonutrient profile."
+     ]
+    ]
+   },
+   "ingr_h": "The six-pillar formula",
+   "ingr_p": "Adaptogens, endocrine balancers, and circulatory enhancers that act across the reproductive, nervous, and hormonal ecosystems.",
+   "ingr": [
+    [
+     "",
+     [
+      [
+       "Pasak Bumi",
+       "Eurycoma longifolia",
+       "Supports healthy testosterone, lean muscle, and reduced fatigue."
+      ],
+      [
+       "Horny Goat Weed",
+       "Epimedium sagittatum",
+       "Improves blood circulation and eases performance anxiety."
+      ],
+      [
+       "Red Ginseng",
+       "Panax ginseng",
+       "Adaptogen that supports adrenal function, mental alertness, and emotional endurance."
+      ],
+      [
+       "Royal Jelly",
+       "Bee secretion concentrate",
+       "Rejuvenates Shukra Dhatu and tones neuro-endocrine pathways."
+      ],
+      [
+       "Kaunch Beej",
+       "Mucuna pruriens",
+       "Supports dopamine, fertility, and motivation."
+      ],
+      [
+       "Ginkgo Biloba",
+       "Ginkgo biloba",
+       "Boosts microcirculation and cognitive clarity."
+      ]
+     ]
+    ]
+   ],
+   "works": {
+    "h": "Three sacred layers of <em>rejuvenation</em>",
+    "p": "Shukra Dhatu, Majja Dhatu, and Ojas form the triad of male vitality. By aligning these layers, Manthrill supports men who are grounded, emotionally steady, and purpose-aligned.",
+    "steps": [
+     [
+      "Shukra Dhatu",
+      "Pasak Bumi + Kaunch Beej directly nourish reproductive tissues and vitality."
+     ],
+     [
+      "Majja Dhatu",
+      "Red Ginseng + Ginkgo Biloba rebuild nervous tissue, sharpen focus, and stabilize endocrine pathways."
+     ],
+     [
+      "Ojas",
+      "Royal Jelly + Horny Goat Weed fortify immune essence, heart energy, and emotional steadiness."
+     ],
+     [
+      "Calms nervous agitation",
+      "Red Ginseng + Mucuna help modulate mood, easing anxiety and mood swings."
+     ],
+     [
+      "Emotional & hormonal rebalance",
+      "Reduces excessive Vata, harmonizes mind and body, and anchors your natural rhythm."
+     ]
+    ]
+   },
+   "who": {
+    "h": "For men 25+ who need <em>grounded stamina</em>",
+    "note": "25+ recommended — designed for men ready to reclaim vitality after years of burnout or stress.",
+    "items": [
+     [
+      "Low stamina & drive",
+      "Men feeling physically depleted or emotionally numb."
+     ],
+     [
+      "Stress-related fatigue",
+      "Performance anxiety and tiredness."
+     ],
+     [
+      "Preparing for fatherhood",
+      "Supporting reproductive health and confidence."
+     ],
+     [
+      "Long-hour professionals",
+      "Desk-bound minds needing clarity and presence."
+     ],
+     [
+      "Athletes & lifters",
+      "Seeking hormonal recovery and tissue repair."
+     ],
+     [
+      "Post-illness restoration",
+      "Rebuilding vitality after viral or emotional depletion."
+     ]
+    ]
+   },
+   "use": {
+    "h": "A nightly ritual to <em>nourish Ojas</em>",
+    "rows": [
+     [
+      "Recommended dosage",
+      "As directed on the pack or by your Ayurvedic practitioner, after dinner with warm milk or water."
+     ],
+     [
+      "Minimum duration",
+      "30 days for baseline replenishment."
+     ],
+     [
+      "Ideal course",
+      "60–90 days for full renewal."
+     ],
+     [
+      "Morning",
+      "Warm water with soaked black raisins."
+     ],
+     [
+      "Sleep",
+      "Lights out by 10:30 PM to nourish Ojas."
+     ],
+     [
+      "Avoid",
+      "Excess caffeine, late-night screens, and chronic stress during the course."
+     ]
+    ]
+   },
+   "faq": {
+    "results": "Most men notice improved energy and stamina within 2-3 weeks. Full benefits typically manifest after 60-90 days of consistent use.",
+    "meds": "",
+    "time": "Take it after dinner with warm milk or water, as directed on the pack or by your Ayurvedic practitioner."
+   }
+  },
+  {
+   "id": "shenity",
+   "file": "shenity",
+   "name": "Shenity Combo",
+   "word": "SHENITY",
+   "cat": "Menstrual Harmony",
+   "title": "Shenity™ Combo",
+   "short": "Menstrual wellness support",
+   "tagline": "Your cycle is sacred. Shenity™ clears, tones, and restores monthly harmony so your inner tides can flow as nature intended.",
+   "pack": "500 ml syrup + 60 tablets",
+   "chips": [
+    "Menstrual Harmony",
+    "AYUSH Licensed",
+    "Hormone-Free"
+   ],
+   "hl": [
+    "Rebalances hormones gently",
+    "Supports cycle comfort & clarity"
+   ],
+   "c1": "#7a52c7",
+   "c2": "#27134f",
+   "acc": "#e0d0ff",
+   "amazon": "https://www.amazon.in/dp/B0G4MBLN98",
+   "ticker": [
+    "Shenity",
+    "Cyclic Intelligence",
+    "Sacred Menstruation",
+    "Hormonal Rebalancing"
+   ],
+   "story": {
+    "eyebrow": "Why Shenity™?",
+    "h": "The Ayurvedic architecture of <em>cyclic intelligence</em>",
+    "p": [
+     "In classical Ayurveda, a woman embodies Prakriti. Her menstrual rhythm mirrors the moon, tides, and elements. When this sacred flow is blocked it shows up as PCOS, irregular periods, white discharge, mood swings, or fatigue. Shenity™ restores the Ritu Chakra described in Ashtanga Hridayam by guiding every phase back home.",
+     "Shenity™ Syrup (500 ml) is a fast-acting detoxifier that cools Pitta, cleanses Rakta Dhatu, and flushes inflammation. Shenity™ Tablets (60) are a Rasayana-based repair system that tones the uterus and supports hormonal balance. Together, they harmonize hormonal, digestive, and emotional systems."
+    ],
+    "cards": [
+     [
+      "Rajasraav Kala · Apana Vata",
+      "Detoxifies the downward flow for timely, comfortable menstruation."
+     ],
+     [
+      "Rajasraav Ante Kala · Kapha",
+      "Builds tissue post-cycle, calming bloating and water retention."
+     ],
+     [
+      "Ritumati Kala · Pitta",
+      "Stabilizes ovulatory fire, cooling acne, cravings, and inflammation."
+     ],
+     [
+      "Rituvyateeta Kala · Pitta-Vata",
+      "Soothes PMS emotions, anxiety, and sleep disturbances."
+     ]
+    ]
+   },
+   "ingr_h": "Core botanical intelligence",
+   "ingr_p": "Each ingredient carries a precise Ayurvedic action to restore hormonal rhythm, detox the reproductive srotas, and nourish tissue.",
+   "ingr": [
+    [
+     "",
+     [
+      [
+       "Ashoka Chhal",
+       "Saraca asoca",
+       "Tones the endometrium and regulates excessive flow."
+      ],
+      [
+       "Lodhra",
+       "Symplocos racemosa",
+       "Anti-inflammatory action reduces discharge and swelling."
+      ],
+      [
+       "Shatavari",
+       "Asparagus racemosus",
+       "Hormonal Rasayana that supports fertility and ojas."
+      ],
+      [
+       "Jatamansi",
+       "Nardostachys jatamansi",
+       "Calms PMS and steadies the mind."
+      ],
+      [
+       "Punarnava",
+       "Boerhavia diffusa",
+       "Decongests the pelvis, drains fluid retention."
+      ],
+      [
+       "Varun + Kachnar",
+       "Crataeva nurvala + Bauhinia variegata",
+       "Classical synergy that clears stagnation."
+      ],
+      [
+       "Triphala",
+       "Haritaki · Bibhitaki · Amla",
+       "Regulates the bowel-liver-uterus axis for clean hormone metabolism."
+      ]
+     ]
+    ]
+   ],
+   "works": {
+    "h": "The mechanism of <em>menstrual rebalancing</em>",
+    "p": "Shenity™ clears accumulated Ama, tones uterine tissue, and harmonizes hormones through five intelligent actions.",
+    "steps": [
+     [
+      "Detoxifies reproductive srotas",
+      "Flushes Ama from the reproductive channels to ease cramps."
+     ],
+     [
+      "Balances estrogen metabolism",
+      "Liver-purifying herbs ensure hormones cycle cleanly without residue."
+     ],
+     [
+      "Strengthens Apana Vata",
+      "Guides downward flow for timely periods and less pain."
+     ],
+     [
+      "Tones uterine tissue",
+      "Tones uterine muscle fibers and clears stagnation."
+     ],
+     [
+      "Builds ojas & vitality",
+      "Enhances skin, energy, and mood by nourishing Agni and Rasayana pathways."
+     ]
+    ]
+   },
+   "who": {
+    "h": "For women and teens seeking <em>hormone-free regulation</em>",
+    "note": "Hormone-free — natural Ayurvedic regulation rooted in sacred science. 100% vegetarian.",
+    "items": [
+     [
+      "Teen cycles",
+      "Early irregularities, cramps, mood shifts."
+     ],
+     [
+      "PCOS / PCOD",
+      "Hormonal acne, delayed ovulation, belly bloating."
+     ],
+     [
+      "White discharge",
+      "Shwetapradar and discomfort."
+     ],
+     [
+      "Post-pill recovery",
+      "Restoring rhythm after contraceptives."
+     ],
+     [
+      "Conscious conception",
+      "Preparing womb health before pregnancy."
+     ],
+     [
+      "Stress & PMS",
+      "Fatigue, PMS instability, emotional swings."
+     ]
+    ]
+   },
+   "use": {
+    "h": "The 30-day Shenity™ course for <em>cyclic remembrance</em>",
+    "rows": [
+     [
+      "Syrup",
+      "15 ml twice daily after meals."
+     ],
+     [
+      "Tablet",
+      "1 tablet twice daily with warm water or milk."
+     ],
+     [
+      "Course duration",
+      "30 days (one combo pack) for full Ritu Chakra support."
+     ],
+     [
+      "Morning ritual",
+      "Ghee + warm water + Munakka to open digestion."
+     ],
+     [
+      "Evening ritual",
+      "Cumin-fennel tea after your Shenity dose to calm Pitta."
+     ],
+     [
+      "Menstrual days",
+      "Rest, avoid stimulants, invite inward attention."
+     ]
+    ]
+   },
+   "faq": {
+    "results": "Most women notice improvements in cycle regularity and hormonal balance within 2-3 cycles (60-90 days). Full benefits, including reduced PMS symptoms and improved skin, typically manifest after consistent use for 3-4 months.",
+    "meds": "especially hormonal treatments",
+    "time": "Take 15 ml syrup or 1 tablet twice daily after meals. For optimal results, follow the morning ritual with ghee and warm water, and the evening ritual with cumin-fennel tea."
+   }
+  },
+  {
+   "id": "hairnova",
+   "file": "hairnova",
+   "name": "Hairnova Oil",
+   "word": "HAIRNOVA",
+   "cat": "Ayurvedic Hair Vitality",
+   "title": "Hairnova™ Root Revival Oil",
+   "short": "Ayurvedic hair revitalizer",
+   "tagline": "Feed the follicles, cool the scalp, and bring back glossy strands with a bhringraj-brahmi complex designed for modern rituals.",
+   "pack": "100 ml therapeutic oil",
+   "chips": [
+    "Hair Repair",
+    "GMP",
+    "ISO"
+   ],
+   "hl": [
+    "Awakens dormant follicles",
+    "Calms heat & dandruff"
+   ],
+   "c1": "#8a5536",
+   "c2": "#2c170d",
+   "acc": "#f3d3b3",
+   "amazon": "https://www.amazon.in/dp/B0G3XHKW9G",
+   "ticker": [
+    "Hairnova",
+    "Root Revival",
+    "Ayurvedic Hair Intelligence"
+   ],
+   "story": {
+    "eyebrow": "Why Hairnova™?",
+    "h": "Born from <em>Keshya Rasayana</em> wisdom",
+    "p": [
+     "In Ayurveda, hair (Kesha) is an extension of Asthi and Majja dhatus — meaning strong bones, nervous system balance, and clean blood are mirrored in every strand. Modern life heats the scalp, dries follicles, and pushes stress into the nervous system.",
+     "Hairnova™ is cooked in the classical Sneha Paka process, where cold-pressed sesame, coconut, and castor oils are infused with decoctions, pastes, and volatile botanicals at precise temperatures — a meditative oil ritual that feeds roots, cools Pitta, and anchors the mind."
+    ],
+    "cards": [
+     [
+      "Follicle feeding",
+      "Bhringraj, Amla, and cold-pressed sesame nourish the papilla for thicker regrowth."
+     ],
+     [
+      "Scalp cooling",
+      "Brahmi and Nili ease excess heat, dandruff, and itch."
+     ],
+     [
+      "Nervous system grounding",
+      "Jatamansi and Vetiver calm the stress that accelerates shedding."
+     ],
+     [
+      "Shine ritual",
+      "Superfine coconut and castor lock in luster without heaviness."
+     ]
+    ]
+   },
+   "ingr_h": "Core botanical intelligence",
+   "ingr_p": "Each plant is chosen for a precise role — stimulating follicles, cooling inflammation, sealing moisture, or calming the mind.",
+   "ingr": [
+    [
+     "",
+     [
+      [
+       "Bhringraj",
+       "Eclipta alba",
+       "Keshya Rasayana famed for thickening and pigment support."
+      ],
+      [
+       "Brahmi",
+       "Bacopa monnieri",
+       "Cools the scalp, relieves itch, and steadies the nervous system."
+      ],
+      [
+       "Amla",
+       "Emblica officinalis",
+       "Vitamin-C rich antioxidant that brings mirror-like sheen."
+      ],
+      [
+       "Jatamansi",
+       "Nardostachys jatamansi",
+       "Anti-stress adaptogen reducing stress-driven shedding."
+      ],
+      [
+       "Nili (Indigo)",
+       "Indigofera tinctoria",
+       "Balances excess heat, supports natural pigment, tames frizz."
+      ],
+      [
+       "Bringamalakadi",
+       "Classical ensemble",
+       "Blend of hibiscus, curry leaves, and methi to seal cuticles."
+      ],
+      [
+       "Tila Taila",
+       "Sesamum indicum",
+       "Penetrative base that carries herbs deep into the scalp."
+      ],
+      [
+       "Lavender & Vetiver",
+       "Aroma therapy",
+       "Encourages deep breathing and rest while oiling."
+      ]
+     ]
+    ]
+   ],
+   "works": {
+    "h": "The mechanism of <em>root revival</em>",
+    "p": "Hairnova™ acts on scalp layers, follicle stems, and the nervous system to reverse daily stressors that accelerate hair fall.",
+    "steps": [
+     [
+      "Opens scalp channels",
+      "Warm oil massage dislodges buildup, allowing herbs to penetrate."
+     ],
+     [
+      "Feeds follicles",
+      "Bhringraj and methi deliver minerals, amino acids, and fatty acids."
+     ],
+     [
+      "Balances heat & microbes",
+      "Cooling botanicals reduce dandruff, flare-ups, and itchy scalp."
+     ],
+     [
+      "Seals cuticle & shine",
+      "Coconut and castor oils smooth frizz and protect against pollutants."
+     ],
+     [
+      "Calms the mind",
+      "Jatamansi and Vetiver lower the stress signals that affect follicles."
+     ]
+    ]
+   },
+   "who": {
+    "h": "Rooted support for every <em>hair journey</em>",
+    "note": "All hair types — a lightweight oil that rinses clean and layers with existing routines.",
+    "items": [
+     [
+      "Stress & burnout",
+      "Job-related shedding, insomnia, nervous tension."
+     ],
+     [
+      "Postpartum & peri-menopause",
+      "Hormonal shifts, scalp dryness, sparse baby hair."
+     ],
+     [
+      "PCOS or thyroid",
+      "Diffuse thinning, oily scalp, stubborn dandruff."
+     ],
+     [
+      "Men & teens",
+      "Early receding hairline, crown thinning."
+     ],
+     [
+      "Heat styling lovers",
+      "Frizz, split ends, lack of shine."
+     ],
+     [
+      "Protective styles",
+      "Braids, buns, or extensions needing scalp relief."
+     ]
+    ]
+   },
+   "use": {
+    "h": "A weekly ritual for <em>shine and resilience</em>",
+    "rows": [
+     [
+      "Night massage",
+      "Warm 5-7 ml, section hair, and massage in circular strokes for 5 minutes."
+     ],
+     [
+      "Steam boost",
+      "Wrap with a warm towel for 10 minutes to enhance penetration."
+     ],
+     [
+      "Wash",
+      "Use a gentle, sulfate-free shampoo the next morning."
+     ],
+     [
+      "Frequency",
+      "2-3 times weekly for recovery; weekly for maintenance."
+     ],
+     [
+      "Spot application",
+      "A few drops daily on the hairline or beard."
+     ],
+     [
+      "Pair with",
+      "Scalp brushing, pranayama, nutrient-dense meals."
+     ]
+    ]
+   },
+   "faq": {
+    "results": "Most users notice improved scalp health and reduced hair fall within 3-4 weeks. Visible regrowth and increased thickness typically manifest after 60-90 days of consistent use, especially when combined with proper scalp care and nutrition.",
+    "meds": "",
+    "time": "Warm 5-7 ml of oil, section your hair, and massage in circular strokes for 5 minutes. Wrap with a warm towel for 10 minutes, then wash with a sulfate-free shampoo the next morning."
+   }
+  }
+ ],
+ "concern": {
+  "heartiva": "Heart Care",
+  "urotiva": "Kidney & Urinary Care",
+  "fitova": "Weight Balance",
+  "manthrill": "Men's Vitality",
+  "shenity": "Women's Wellness",
+  "hairnova": "Hair Vitality"
+ },
+ "herbs": [
+  [
+   "Arjuna",
+   "Terminalia arjuna",
+   "The classical Hridya herb, used for heart tone and strength.",
+   "heartiva"
+  ],
+  [
+   "Gokshura",
+   "Tribulus terrestris",
+   "Mutravirechaka; nourishes kidneys and reproductive tissues.",
+   "urotiva"
+  ],
+  [
+   "Guggul",
+   "Commiphora mukul",
+   "Medohara resin that mobilizes stubborn fat deposits.",
+   "fitova"
+  ],
+  [
+   "Kaunch Beej",
+   "Mucuna pruriens",
+   "Supports dopamine, fertility, and motivation.",
+   "manthrill"
+  ],
+  [
+   "Shatavari",
+   "Asparagus racemosus",
+   "Hormonal Rasayana that supports fertility and ojas.",
+   "shenity"
+  ],
+  [
+   "Bhringraj",
+   "Eclipta alba",
+   "Keshya Rasayana famed for thickening and pigment support.",
+   "hairnova"
+  ],
+  [
+   "Punarnava",
+   "Boerhavia diffusa",
+   "Diuretic herb that releases water retention and puffiness.",
+   "urotiva"
+  ],
+  [
+   "Brahmi",
+   "Bacopa monnieri",
+   "Cools the scalp, relieves itch, and steadies the nervous system.",
+   "hairnova"
+  ]
+ ],
+ "process": [
+  [
+   "Sourced from trusted growers",
+   "Premium-quality herbs and the finest natural ingredients, sourced from trusted growers and suppliers across India.",
+   "Botanical Origin",
+   "Pan-India sourcing",
+   "<svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 38C10 21 21 10 38 10c0 17-11 28-28 28Z\"/><path d=\"M10 38 30 18\"/><path d=\"M21 27h9M17 31v-9\"/></svg>"
+  ],
+  [
+   "Formulated from classical texts",
+   "Formulations rooted in Charaka, Sushruta, and Ashtanga Hridayam, blended with modern wellness protocols.",
+   "Classical Samhita",
+   "Charaka & Sushruta",
+   "<svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 12h12a4 4 0 0 1 4 4v22a3 3 0 0 0-3-3H8V12Z\"/><path d=\"M40 12H28a4 4 0 0 0-4 4v22a3 3 0 0 1 3-3h13V12Z\"/><path d=\"M13 19h5M13 25h5M30 19h5M30 25h5\"/></svg>"
+  ],
+  [
+   "Crafted in certified facilities",
+   "Manufactured in GMP and ISO certified facilities, free from artificial preservatives, parabens, and harmful chemicals.",
+   "Certified Craft",
+   "GMP & ISO facilities",
+   "<svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22h24a12 12 0 0 1-24 0Z\"/><path d=\"M16 36h16\"/><path d=\"m28 22 7-12\"/><path d=\"M19 16c0-3 2-4 2-7M25 16c0-2 1.5-3 1.5-5.5\"/></svg>"
+  ],
+  [
+   "Rigorous quality checks",
+   "Every product undergoes rigorous quality checks, ensuring safety, efficacy, and authenticity in every bottle.",
+   "Purity Assay",
+   "Safety & authenticity",
+   "<svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M24 8 37 13v11c0 8.5-5.5 14-13 17-7.5-3-13-8.5-13-17V13l13-5Z\"/><path d=\"m18 24 4.2 4.2L30 20\"/></svg>"
+  ],
+  [
+   "Delivered with guidance",
+   "Delivered through our Amazon store, with our wellness team on WhatsApp for personalised guidance on usage.",
+   "Guided Care",
+   "Amazon & WhatsApp",
+   "<svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M19 9h10v5l4 4v20a3 3 0 0 1-3 3H18a3 3 0 0 1-3-3V18l4-4V9Z\"/><path d=\"M19 14h10M15 24h18\"/><path d=\"M24 28v5M21.5 30.5h5\"/></svg>"
+  ]
+ ],
+ "certs": [
+  [
+   "GMP",
+   "GMP Certified",
+   "Good manufacturing practice"
+  ],
+  [
+   "ISO",
+   "ISO Certified",
+   "Certified facilities"
+  ],
+  [
+   "AYUSH",
+   "AYUSH Licensed",
+   "Select formulations"
+  ],
+  [
+   "LAB",
+   "Lab Tested",
+   "Purity & heavy-metal safety"
+  ],
+  [
+   "VEG",
+   "100% Vegetarian",
+   "Select formulations"
+  ],
+  [
+   "PURE",
+   "100% Natural",
+   "No artificial preservatives"
+  ]
+ ],
+ "formMap": {
+  "heartiva": [
+   "combo",
+   "Dual Combos",
+   "Syrup + Tablets Combo"
+  ],
+  "urotiva": [
+   "syrup",
+   "Herbal Syrups",
+   "Therapeutic Syrup"
+  ],
+  "fitova": [
+   "syrup",
+   "Herbal Syrups",
+   "Botanical Syrup"
+  ],
+  "manthrill": [
+   "single",
+   "Capsules & Oils",
+   "Herbal Capsules"
+  ],
+  "shenity": [
+   "combo",
+   "Dual Combos",
+   "Syrup + Tablets Combo"
+  ],
+  "hairnova": [
+   "single",
+   "Capsules & Oils",
+   "Therapeutic Hair Oil"
+  ]
+ },
+ "relatedMap": {
+  "heartiva": [
+   [
+    "fitova",
+    "Metabolic & Lipid Support"
+   ],
+   [
+    "manthrill",
+    "Daily Vitality Rasayana"
+   ],
+   [
+    "shenity",
+    "Dual Combo Ritual"
+   ]
+  ],
+  "urotiva": [
+   [
+    "fitova",
+    "Agni & Detox Syrup"
+   ],
+   [
+    "heartiva",
+    "Circulatory Support"
+   ],
+   [
+    "hairnova",
+    "Pitta Cooling Care"
+   ]
+  ],
+  "fitova": [
+   [
+    "heartiva",
+    "Heart & Lipid Balance"
+   ],
+   [
+    "urotiva",
+    "Fluid & Detox Flow"
+   ],
+   [
+    "shenity",
+    "Hormonal Metabolism"
+   ]
+  ],
+  "manthrill": [
+   [
+    "heartiva",
+    "Stamina & Circulation"
+   ],
+   [
+    "fitova",
+    "Energy & Metabolism"
+   ],
+   [
+    "hairnova",
+    "Stress & Root Care"
+   ]
+  ],
+  "shenity": [
+   [
+    "hairnova",
+    "Hormone-Linked Hair Care"
+   ],
+   [
+    "fitova",
+    "PCOS & Metabolic Balance"
+   ],
+   [
+    "heartiva",
+    "Emotional & Cardiac Calm"
+   ]
+  ],
+  "hairnova": [
+   [
+    "shenity",
+    "Internal Hormonal Harmony"
+   ],
+   [
+    "fitova",
+    "Agni & Nutrient Absorption"
+   ],
+   [
+    "manthrill",
+    "Stress & Vitality Support"
+   ]
+  ]
+ },
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/ShuchiAyurveda.Official",
+   "<svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M13.500 21v-7.500h2.500l.400-3h-2.900V8.600c0-.900.300-1.500 1.500-1.500h1.500V4.400c-.300 0-1.200-.100-2.200-.100-2.200 0-3.700 1.300-3.700 3.800v2.400H8v3h2.600V21h2.900Z\"/></svg>"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/shuchiayurveda.official/",
+   "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><rect x=\"3.500\" y=\"3.500\" width=\"17\" height=\"17\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"17.300\" cy=\"6.700\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+  ],
+  [
+   "LinkedIn",
+   "https://www.linkedin.com/company/shuchi-ayurveda/",
+   "<svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M6.500 9H3.800v11h2.700V9ZM5.100 4a1.600 1.600 0 1 0 0 3.200 1.600 1.600 0 0 0 0-3.200ZM20.200 13.700c0-3-1.600-4.900-4.200-4.900-1.300 0-2.200.600-2.700 1.400V9h-2.700v11h2.700v-5.900c0-1.500.700-2.500 2-2.500 1.200 0 1.900.900 1.900 2.500V20h2.900l.100-6.300Z\"/></svg>"
+  ],
+  [
+   "YouTube",
+   "https://www.youtube.com/@ShuchiAyurveda.Official",
+   "<svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M21.600 7.200a2.500 2.500 0 0 0-1.800-1.800C18.200 5 12 5 12 5s-6.200 0-7.800.400A2.500 2.500 0 0 0 2.400 7.200C2 8.800 2 12 2 12s0 3.200.400 4.800a2.500 2.500 0 0 0 1.800 1.800C5.800 19 12 19 12 19s6.200 0 7.800-.400a2.500 2.500 0 0 0 1.800-1.800c.400-1.600.400-4.800.400-4.800s0-3.200-.400-4.800ZM10 15V9l5.200 3-5.200 3Z\"/></svg>"
+  ]
+ ]
+}
