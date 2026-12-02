@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import type { ReactNode } from "react";
 import Shell from "@/components/Shell";
 import { Cta, Marquee, Stats, delay } from "@/components/blocks";
 import { Arrow } from "@/components/icons";
@@ -18,25 +17,10 @@ export const metadata: Metadata = {
 
 const mt20 = { marginTop: 20 };
 
-const PROMISES: [string, string, string, ReactNode][] = [
-  [
-    "Pure Ingredients",
-    "Sourced with care",
-    "Only the finest natural ingredients sourced from trusted suppliers across India.",
-    <><path d="M12 21c-5-3-8-7-8-12 4 0 6 1 8 4 2-3 4-4 8-4 0 5-3 9-8 12Z" /><path d="M12 13V4" /></>,
-  ],
-  [
-    "Quality Certified",
-    "GMP & ISO facilities",
-    "GMP and ISO certified manufacturing facilities ensuring the highest standards.",
-    <><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3Z" /><path d="M8.5 12l2.5 2.5 4.5-5" /></>,
-  ],
-  [
-    "Holistic Approach",
-    "Mind, body & lifestyle",
-    "Comprehensive wellness solutions for mind, body, and lifestyle balance.",
-    <><circle cx="12" cy="12" r="9" /><path d="M12 3a9 9 0 0 1 0 18M12 3a4.5 4.5 0 0 0 0 9 4.5 4.5 0 0 1 0 9" /></>,
-  ],
+const PROMISES: [string, string][] = [
+  ["Pure Ingredients", "Only the finest natural ingredients sourced from trusted suppliers across India."],
+  ["Quality Certified", "GMP and ISO certified manufacturing facilities ensuring the highest standards."],
+  ["Holistic Approach", "Comprehensive wellness solutions for mind, body, and lifestyle balance."],
 ];
 
 export default function AboutPage() {
@@ -153,20 +137,11 @@ export default function AboutPage() {
               </article>
             </div>
             <div className="pillars" style={mt20}>
-              {PROMISES.map(([label, title, body, icon], i) => (
-                <article key={label} className="pillar group" data-r="" style={i ? delay(i * 0.1) : undefined}>
-                  <span aria-hidden="true" className="pointer-events-none absolute -top-[.18em] right-[clamp(14px,2vw,28px)] font-disp text-[clamp(84px,9vw,132px)] leading-none font-medium text-forest/[.05] transition-colors duration-500 select-none group-hover:text-gold-deep/[.14]">
-                    {pad2(i + 4)}
-                  </span>
-                  <span className="ic" style={{ marginTop: 0 }}>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                      {icon}
-                    </svg>
-                  </span>
-                  <small>{label}</small>
-                  <h3>{title}</h3>
+              {PROMISES.map(([label, body], i) => (
+                <article key={label} className="pillar" data-r="" style={i ? delay(i * 0.1) : undefined}>
+                  <span className="n">{pad2(i + 4)}</span>
+                  <h3 style={mt20}>{label}</h3>
                   <p>{body}</p>
-                  <span aria-hidden="true" className="absolute inset-x-0 bottom-0 h-[2px] origin-left scale-x-0 bg-gradient-to-r from-gold-deep to-gold-light transition-transform duration-700 ease-brand group-hover:scale-x-100" />
                 </article>
               ))}
             </div>
