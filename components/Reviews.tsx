@@ -111,7 +111,7 @@ export default function Reviews({ reviews, shareHref, storeHref }: { reviews: Re
           <div
             key={r.name}
             aria-hidden="true"
-            className={`pointer-events-none absolute inset-0 -z-10 transition-opacity duration-700 ease-brand ${i === cur ? "opacity-100" : "opacity-0"}`}
+            className={`pointer-events-none absolute inset-0 -z-10 transition-opacity duration-300 ease-brand ${i === cur ? "opacity-100" : "opacity-0"}`}
             style={{
               background: `radial-gradient(90% 80% at 100% 0%, color-mix(in srgb, ${r.product.c1} 52%, transparent), transparent 62%), radial-gradient(70% 60% at 0% 100%, color-mix(in srgb, ${r.product.c2} 60%, transparent), transparent 70%)`,
             }}

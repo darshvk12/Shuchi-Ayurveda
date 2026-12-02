@@ -10,7 +10,7 @@
   /* ---------- page transition ---------- */
   if (html.classList.contains('arriving')) requestAnimationFrame(() => requestAnimationFrame(() => {
     html.classList.remove('arriving'); html.classList.add('arrived');
-    setTimeout(() => html.classList.remove('arrived'), 1100);
+    setTimeout(() => html.classList.remove('arrived'), 600);
   }));
   addEventListener('pageshow', e => { if (e.persisted) html.classList.remove('leaving', 'arriving'); });
   if (!RM) document.addEventListener('click', e => {
@@ -21,7 +21,7 @@
     e.preventDefault();
     try { sessionStorage.setItem('sa-pt', '1'); } catch (_) {}
     html.classList.add('leaving');
-    setTimeout(() => location.href = a.href, 620);
+    setTimeout(() => location.href = a.href, 360);
   });
 
   /* ---------- split headings + scrub words ---------- */
@@ -105,19 +105,33 @@
     const blades = $$('.proc-blade', proc), triggers = $$('.pb-trigger', proc),
       cnt = $('.proc-count b', proc), folio = $('.proc-folio', proc);
     let active = Math.max(0, blades.findIndex(b => b.classList.contains('is-active')));
+    let procVis = false, procHold = false, procTouched = 0;
     const go = i => {
       active = (i + blades.length) % blades.length;
       blades.forEach((b, k) => b.classList.toggle('is-active', k === active));
       triggers.forEach((t, k) => t.setAttribute('aria-expanded', String(k === active)));
       if (cnt) cnt.textContent = String(active + 1).padStart(2, '0');
     };
-    triggers.forEach((t, i) => t.addEventListener('click', () => go(i)));
-    $$('[data-proc-dir]', proc).forEach(b => b.addEventListener('click', () => go(active + parseInt(b.dataset.procDir, 10))));
-    $$('[data-proc-next]', proc).forEach(b => b.addEventListener('click', () => go(active + 1)));
-    if (folio) folio.addEventListener('keydown', e => {
-      if (e.key === 'ArrowRight') { e.preventDefault(); go(active + 1); }
-      else if (e.key === 'ArrowLeft') { e.preventDefault(); go(active - 1); }
-    });
+    const touch = () => { procTouched = performance.now(); };
+    triggers.forEach((t, i) => t.addEventListener('click', () => { touch(); go(i); }));
+    $$('[data-proc-dir]', proc).forEach(b => b.addEventListener('click', () => { touch(); go(active + parseInt(b.dataset.procDir, 10)); }));
+    $$('[data-proc-next]', proc).forEach(b => b.addEventListener('click', () => { touch(); go(active + 1); }));
+    if (folio) {
+      folio.addEventListener('keydown', e => {
+        if (e.key === 'ArrowRight') { e.preventDefault(); touch(); go(active + 1); }
+        else if (e.key === 'ArrowLeft') { e.preventDefault(); touch(); go(active - 1); }
+      });
+      folio.addEventListener('mouseenter', () => { procHold = true; });
+      folio.addEventListener('mouseleave', () => { procHold = false; });
+      folio.addEventListener('focusin', () => { procHold = true; });
+      folio.addEventListener('focusout', () => { procHold = false; });
+    }
+    new IntersectionObserver(es => { procVis = es[0].isIntersecting; }, { threshold: .2 }).observe(proc);
+    setInterval(() => {
+      if (procVis && !procHold && !document.hidden && !RM && performance.now() - procTouched > 4500) {
+        go(active + 1);
+      }
+    }, 2800);
   }
 
   /* ---------- scroll-driven ---------- */

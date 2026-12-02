@@ -65,3 +65,74 @@ export function Leaf({ kind, x, y, s, r, i }: { kind: "leaf" | "sprig"; x: strin
     </span>
   );
 }
+
+/** Authentic certification emblems for GMP, ISO, AYUSH, Lab Tested, 100% Vegetarian (FSSAI mark), and 100% Natural. */
+export function CertMark({ mark }: { mark: string }) {
+  switch (mark) {
+    case "GMP":
+      return (
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="21" stroke="currentColor" strokeWidth="1.4" strokeDasharray="3 1.5" />
+          <circle cx="24" cy="24" r="17.5" stroke="currentColor" strokeWidth="1.2" />
+          <path d="M18 14.5l2 2 4-3.5 4 3.5 2-2" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" />
+          <text x="24" y="27.5" textAnchor="middle" fill="currentColor" fontSize="10.5" fontWeight="700" fontFamily="var(--disp)" letterSpacing="0.06em">
+            GMP
+          </text>
+          <text x="24" y="34.5" textAnchor="middle" fill="currentColor" fontSize="4.3" fontWeight="600" letterSpacing="0.16em" opacity=".85">
+            CERTIFIED
+          </text>
+        </svg>
+      );
+    case "ISO":
+      return (
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="20" stroke="currentColor" strokeWidth="1.4" />
+          <ellipse cx="24" cy="24" rx="10" ry="20" stroke="currentColor" strokeWidth="1.1" opacity=".6" />
+          <path d="M6 16h36M6 32h36" stroke="currentColor" strokeWidth="1.1" opacity=".6" />
+          <rect x="7" y="18" width="34" height="12" rx="2" fill="#123325" stroke="currentColor" strokeWidth="1.2" />
+          <text x="24" y="27.2" textAnchor="middle" fill="currentColor" fontSize="10" fontWeight="700" fontFamily="var(--disp)" letterSpacing="0.12em">
+            ISO
+          </text>
+        </svg>
+      );
+    case "AYUSH":
+      return (
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="21" stroke="currentColor" strokeWidth="1.3" />
+          <path d="M24 10c2.8 4 2.8 8.2 0 11.5-2.8-3.3-2.8-7.5 0-11.5Z" fill="currentColor" opacity=".9" />
+          <path d="M24 21.5c-4.5-1.2-7.8-4.2-9-8 4.4-.3 7.6 2 9 8Zm0 0c4.5-1.2 7.8-4.2 9-8-4.4-.3-7.6 2-9 8Z" stroke="currentColor" strokeWidth="1.2" strokeLinejoin="round" />
+          <path d="M14 23.5c3.5.5 6.8 0 10-1.5 3.2 1.5 6.5 2 10 1.5" stroke="currentColor" strokeWidth="1.1" strokeLinecap="round" opacity=".7" />
+          <text x="24" y="33.5" textAnchor="middle" fill="currentColor" fontSize="7.4" fontWeight="700" fontFamily="var(--disp)" letterSpacing="0.1em">
+            AYUSH
+          </text>
+        </svg>
+      );
+    case "LAB":
+      return (
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="21" stroke="currentColor" strokeWidth="1.2" opacity=".45" />
+          <path d="M19 12h10M21 12v6.5l-7.2 12.6A2.5 2.5 0 0 0 16 34.8h16a2.5 2.5 0 0 0 2.2-3.7L27 18.5V12" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M16.5 28h15" stroke="currentColor" strokeWidth="1.2" opacity=".7" />
+          <circle cx="21.5" cy="31" r="1.2" fill="currentColor" />
+          <circle cx="26" cy="29.8" r="1" fill="currentColor" />
+          <path d="M29.5 14l2 2 4-4" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      );
+    case "VEG":
+      return (
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <rect x="8" y="8" width="32" height="32" rx="4" stroke="#34c759" strokeWidth="2.4" />
+          <circle cx="24" cy="24" r="9.5" fill="#34c759" />
+        </svg>
+      );
+    default:
+      return (
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="21" stroke="currentColor" strokeWidth="1.2" opacity=".45" />
+          <path d="M14 33C14 20 22 13 35 12c-1 13-8 21-21 21Z" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" />
+          <path d="M14 33c5-5 11-10 17-15" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
+          <path d="M24 27c-1-3-1-6 0-9" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" opacity=".75" />
+        </svg>
+      );
+  }
+}

@@ -5,7 +5,7 @@ import Shell from "@/components/Shell";
 import Stars from "@/components/Stars";
 import WhyBridge from "@/components/WhyBridge";
 import { Cta, Faq, Marquee, Stats, delay } from "@/components/blocks";
-import { Arrow, ArrowLeft, Leaf } from "@/components/icons";
+import { Arrow, ArrowLeft, CertMark, Leaf } from "@/components/icons";
 import { REVIEWS, REVIEW_SUMMARY } from "@/data/reviews";
 import { CERTS, CONCERN, HERBS, PROCESS, PRODUCTS, STORE, WA, byId, href, img, pad2, tint, type Pair } from "@/lib/data";
 
@@ -376,7 +376,7 @@ export default function HomePage() {
                   <img key={p.id} src={img(p)} alt={p.name} loading="lazy" />
                 ))}
               </div>
-              <div className="ring">
+              <div className="w-ring">
                 {PRODUCTS.map((p, i) => (
                   <button key={p.id} className="w-item" style={{ "--a": `${i * 60}deg`, ...tint(p) } as CSSProperties} data-c={p.c1} aria-label={p.name}>
                     <span>
@@ -497,7 +497,9 @@ export default function HomePage() {
             <div className="trust-row">
               {CERTS.map(([mark, name, sub], i) => (
                 <div key={mark} className="trust-item" data-r="" style={delay(i * 0.05)}>
-                  <span className="trust-mark">{mark}</span>
+                  <span className="trust-mark">
+                    <CertMark mark={mark} />
+                  </span>
                   <div>
                     <b>{name}</b>
                     <small>{sub}</small>

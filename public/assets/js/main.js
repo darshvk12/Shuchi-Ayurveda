@@ -108,7 +108,7 @@
       underline(to);
       if (RM) { A.classList.remove('cur'); B.classList.add('cur'); cur = to; return; }
       busy = true;
-      const W = hero.clientWidth, la = layers(A), lb = layers(B), t0 = performance.now(), DUR = 1050;
+      const W = hero.clientWidth, la = layers(A), lb = layers(B), t0 = performance.now(), DUR = 650;
       B.classList.add('under');
       set(lb, dir * W);
       const frame = now => {
@@ -143,20 +143,20 @@
     });
     setInterval(() => {
       const r = hero.getBoundingClientRect();
-      if (document.hidden || body.classList.contains('pre') || performance.now() - lastAct < 9000 || scrollY > innerHeight * .4) return;
+      if (document.hidden || body.classList.contains('pre') || performance.now() - lastAct < 6000 || scrollY > innerHeight * .4) return;
       go(cur + 1, 1);
-    }, 5200);
+    }, 3600);
     addEventListener('resize', () => underline(cur));
     underline(0);
     enterHero = () => {
       underline(0);
       if (RM) return;
       body.classList.add('hero-enter');
-      enterTimer = setTimeout(() => body.classList.remove('hero-enter'), 1500);
+      enterTimer = setTimeout(() => body.classList.remove('hero-enter'), 1000);
       const prod = $('.l-prod', slides[0]);
       if (prod) prod.animate(
         [{ opacity: 0, transform: 'translate3d(0, 28px, 0) scale(.97)' }, { opacity: 1, transform: 'translate3d(0, 0, 0) scale(1)' }],
-        { duration: 1000, easing: 'cubic-bezier(.22, 1, .36, 1)' });
+        { duration: 680, easing: 'cubic-bezier(.22, 1, .36, 1)' });
     };
   }
 
@@ -199,7 +199,7 @@
         statEl.classList.remove('swap');
       }, 180);
     };
-    const DUR = 1850, t0 = performance.now();
+    const DUR = 1150, t0 = performance.now();
     const tick = now => {
       if (!alive) return;
       const p = clamp((now - t0) / DUR);
@@ -208,14 +208,14 @@
       if (pctEl) pctEl.textContent = Math.round(eased * 100) + '%';
       if (p >= 1) {
         setMsg(3);
-        setTimeout(finish, 260);
+        setTimeout(finish, 180);
         return;
       }
       setMsg(Math.min(2, Math.floor(p * 3)));
       requestAnimationFrame(tick);
     };
     requestAnimationFrame(tick);
-    fallback = setTimeout(finish, 3200);
+    fallback = setTimeout(finish, 2100);
     const skip = $('.skip', intro);
     if (skip) skip.addEventListener('click', finish);
   } else {
@@ -244,8 +244,8 @@
     $('.w-next', sec).addEventListener('click', () => { touched = performance.now(); step++; show(); });
     $('.w-prev', sec).addEventListener('click', () => { touched = performance.now(); step--; show(); });
     let vis = false;
-    new IntersectionObserver(e => vis = e[0].isIntersecting, { threshold: .4 }).observe(sec);
-    setInterval(() => { if (vis && !document.hidden && !RM && performance.now() - touched > 9000) { step++; show(); } }, 4200);
+    new IntersectionObserver(e => vis = e[0].isIntersecting, { threshold: .25 }).observe(sec);
+    setInterval(() => { if (vis && !document.hidden && !RM && performance.now() - touched > 4500) { step++; show(); } }, 2600);
     show();
   }
 
