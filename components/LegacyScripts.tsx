@@ -9,7 +9,7 @@ declare global {
   }
 }
 
-const SCRIPTS = ["/assets/js/main.js?v=11", "/assets/js/fx.js?v=9", "/assets/js/showcase.js?v=12"];
+const SCRIPTS = ["/assets/js/main.js?v=12", "/assets/js/fx.js?v=10", "/assets/js/showcase.js?v=12"];
 
 const load = (src: string) =>
   new Promise<void>((resolve) => {

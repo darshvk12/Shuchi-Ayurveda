@@ -10,7 +10,7 @@
   /* ---------- page transition ---------- */
   if (html.classList.contains('arriving')) requestAnimationFrame(() => requestAnimationFrame(() => {
     html.classList.remove('arriving'); html.classList.add('arrived');
-    setTimeout(() => html.classList.remove('arrived'), 600);
+    setTimeout(() => html.classList.remove('arrived'), 420);
   }));
   addEventListener('pageshow', e => { if (e.persisted) html.classList.remove('leaving', 'arriving'); });
   if (!RM) document.addEventListener('click', e => {
@@ -21,7 +21,7 @@
     e.preventDefault();
     try { sessionStorage.setItem('sa-pt', '1'); } catch (_) {}
     html.classList.add('leaving');
-    setTimeout(() => location.href = a.href, 360);
+    setTimeout(() => location.href = a.href, 260);
   });
 
   /* ---------- split headings + scrub words ---------- */
@@ -128,10 +128,10 @@
     }
     new IntersectionObserver(es => { procVis = es[0].isIntersecting; }, { threshold: .2 }).observe(proc);
     setInterval(() => {
-      if (procVis && !procHold && !document.hidden && !RM && performance.now() - procTouched > 4500) {
+      if (procVis && !procHold && !document.hidden && !RM && performance.now() - procTouched > 2500) {
         go(active + 1);
       }
-    }, 2800);
+    }, 1800);
   }
 
   /* ---------- scroll-driven ---------- */

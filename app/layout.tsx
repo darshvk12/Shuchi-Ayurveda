@@ -26,7 +26,7 @@ const BOOT = `(function(d){d.classList.add('js');try{if(sessionStorage.getItem('
 
 // The original design system is served as-is (no build-time CSS rewriting) inside the
 // `legacy` cascade layer, so it renders exactly as authored and Tailwind utilities win over it.
-const LEGACY_CSS = `@layer theme, legacy, components, utilities;@import url("/assets/css/style.css?v=12") layer(legacy);@import url("/assets/css/fx.css?v=20") layer(legacy);`;
+const LEGACY_CSS = `@layer theme, legacy, components, utilities;@import url("/assets/css/style.css?v=13") layer(legacy);@import url("/assets/css/fx.css?v=21") layer(legacy);`;
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
@@ -38,8 +38,8 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap"
           rel="stylesheet"
         />
-        <link rel="preload" as="style" href="/assets/css/style.css?v=12" />
-        <link rel="preload" as="style" href="/assets/css/fx.css?v=20" />
+        <link rel="preload" as="style" href="/assets/css/style.css?v=13" />
+        <link rel="preload" as="style" href="/assets/css/fx.css?v=21" />
         <style dangerouslySetInnerHTML={{ __html: LEGACY_CSS }} />
         <script dangerouslySetInnerHTML={{ __html: BOOT }} />
       </head>

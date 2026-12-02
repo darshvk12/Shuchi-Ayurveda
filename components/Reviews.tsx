@@ -34,8 +34,8 @@ const ctrlBtn =
 export default function Reviews({ reviews, shareHref, storeHref }: { reviews: ReviewItem[]; shareHref: string; storeHref: string }) {
   const count = reviews.length;
   const [cur, setCur] = useState(0);
-  const [auto, setAuto] = useState(true); // autoplay until the visitor takes control
-  const [hold, setHold] = useState(false); // hover / keyboard focus
+  const [cycle, setCycle] = useState(0);
+  const [hold, setHold] = useState(false); // mouse hover over the active review card
   const [inView, setInView] = useState(false);
   const [reduced, setReduced] = useState(false);
   const root = useRef<HTMLDivElement>(null);
@@ -47,7 +47,7 @@ export default function Reviews({ reviews, shareHref, storeHref }: { reviews: Re
     const sync = () => setReduced(mq.matches);
     sync();
     mq.addEventListener("change", sync);
-    const io = new IntersectionObserver(([e]) => setInView(e.isIntersecting), { threshold: 0.35 });
+    const io = new IntersectionObserver(([e]) => setInView(e.isIntersecting), { threshold: 0.15 });
     if (root.current) io.observe(root.current);
     return () => {
       mq.removeEventListener("change", sync);
@@ -57,7 +57,7 @@ export default function Reviews({ reviews, shareHref, storeHref }: { reviews: Re
 
   const go = useCallback((i: number) => setCur(((i % count) + count) % count), [count]);
   const pick = (i: number) => {
-    setAuto(false);
+    setCycle((c) => c + 1);
     go(i);
   };
 
@@ -83,7 +83,7 @@ export default function Reviews({ reviews, shareHref, storeHref }: { reviews: Re
     if (Math.abs(dx) > 45) pick(cur + (dx < 0 ? 1 : -1));
   };
 
-  const playing = auto && !reduced && count > 1;
+  const playing = !reduced && count > 1;
   const running = playing && inView && !hold;
 
   return (
@@ -91,10 +91,6 @@ export default function Reviews({ reviews, shareHref, storeHref }: { reviews: Re
       ref={root}
       data-r=""
       className="mt-[clamp(32px,4vw,52px)] grid items-stretch gap-[clamp(20px,2.4vw,32px)] lg:grid-cols-[minmax(0,1.32fr)_minmax(0,.68fr)]"
-      onMouseEnter={() => setHold(true)}
-      onMouseLeave={() => setHold(false)}
-      onFocus={() => setHold(true)}
-      onBlur={() => setHold(false)}
     >
       {/* ---------- featured review ---------- */}
       <div
@@ -103,6 +99,12 @@ export default function Reviews({ reviews, shareHref, storeHref }: { reviews: Re
         aria-labelledby={`rev-tab-${cur}`}
         aria-live={playing ? "off" : "polite"}
         className="relative isolate flex touch-pan-y flex-col overflow-hidden rounded-[4px] bg-forest p-[clamp(24px,3.4vw,52px)] text-cream shadow-[0_40px_80px_-48px_rgba(14,42,30,.75)]"
+        onPointerEnter={(e) => {
+          if (e.pointerType === "mouse") setHold(true);
+        }}
+        onPointerLeave={(e) => {
+          if (e.pointerType === "mouse") setHold(false);
+        }}
         onPointerDown={onPointerDown}
         onPointerUp={onPointerUp}
       >
@@ -111,7 +113,7 @@ export default function Reviews({ reviews, shareHref, storeHref }: { reviews: Re
           <div
             key={r.name}
             aria-hidden="true"
-            className={`pointer-events-none absolute inset-0 -z-10 transition-opacity duration-300 ease-brand ${i === cur ? "opacity-100" : "opacity-0"}`}
+            className={`pointer-events-none absolute inset-0 -z-10 transition-opacity duration-200 ease-brand ${i === cur ? "opacity-100" : "opacity-0"}`}
             style={{
               background: `radial-gradient(90% 80% at 100% 0%, color-mix(in srgb, ${r.product.c1} 52%, transparent), transparent 62%), radial-gradient(70% 60% at 0% 100%, color-mix(in srgb, ${r.product.c2} 60%, transparent), transparent 70%)`,
             }}
@@ -184,26 +186,13 @@ export default function Reviews({ reviews, shareHref, storeHref }: { reviews: Re
           <span className="ml-1 font-disp text-[13px] tracking-[.16em] text-cream/60 sm:ml-2 sm:tracking-[.2em]">
             <b className="text-[20px] font-semibold text-gold-light">{pad2(cur + 1)}</b> / {pad2(count)}
           </span>
-          {!reduced && count > 1 && (
-            <button
-              type="button"
-              onClick={() => setAuto((a) => !a)}
-              aria-pressed={!auto}
-              className="ml-auto inline-flex cursor-pointer items-center gap-2 text-[11px] font-bold tracking-[.2em] text-cream/60 uppercase transition-colors duration-300 hover:text-gold-light"
-            >
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" className="block" aria-hidden="true">
-                {auto ? <path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" /> : <path d="M8 5l11 7-11 7V5z" />}
-              </svg>
-              {auto ? "Pause" : "Play"}
-            </button>
-          )}
         </div>
 
         {/* autoplay progress — when the bar completes, the next review is shown */}
         {playing && (
           <span aria-hidden="true" className="absolute inset-x-0 bottom-0 h-[3px] bg-cream/10">
             <span
-              key={cur}
+              key={`${cur}-${cycle}`}
               className="block h-full origin-left animate-rev-progress bg-gradient-to-r from-gold to-gold-light"
               style={{ animationPlayState: running ? "running" : "paused" } as CSSProperties}
               onAnimationEnd={() => go(cur + 1)}
